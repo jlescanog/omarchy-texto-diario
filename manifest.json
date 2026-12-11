@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "jhair.texto-diario",
+  "name": "Texto diario",
+  "version": "1.0.0",
+  "author": "jhair",
+  "description": "Muestra el texto diario de wol.jw.org",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Texto diario", "description": "Muestra el texto diario de wol.jw.org", "category": "Tools", "allowMultiple": false, "defaultSection": "right" }
+}
