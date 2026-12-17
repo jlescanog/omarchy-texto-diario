@@ -11,9 +11,11 @@ Solo usa internet la primera vez que se abre cada día. Necesita `curl` y, para 
 ## Instalación
 
 ```bash
-omarchy plugin add <url-del-repositorio>
-omarchy bar put jhair.texto-diario --after omarchy.tailscale
+omarchy plugin add https://github.com/jlescanog/omarchy-texto-diario --enable
+omarchy bar put jhair.texto-diario
 ```
+
+Para moverlo de lugar: `omarchy bar move jhair.texto-diario --section right --index 0`
 
 Para actualizarlo: `omarchy plugin update jhair.texto-diario`
 
